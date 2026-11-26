@@ -4,6 +4,7 @@ import Contact from "@/components/Contact";
 import Navbar from "@/components/Navbar";
 import GameJams from "@/components/GameJams";
 import Hero from "@/components/Hero";
+import PixelArtGallery from "@/components/PixelArtGallery";
 import Projects from "@/components/Projects";
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
         <Hero />
         <Projects />
         <Blog />
+        <PixelArtGallery />
         <GameJams />
         <About />
         <Contact />

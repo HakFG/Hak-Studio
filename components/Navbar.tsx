@@ -9,6 +9,7 @@ const LINKS = [
   { label: "Bem-Vindo", id: "bem-vindo" },
   { label: "Projetos", id: "projetos" },
   { label: "Blog", id: "blog" },
+  { label: "Pixel Art", id: "pixel-art" },
   { label: "Games Jam", id: "games-jam" },
   { label: "Sobre Mim", id: "sobre-mim" },
   { label: "Contatos", id: "contatos" },
