@@ -85,6 +85,20 @@ body {
 .article-content code { border-radius: 0.35rem; background: rgba(0, 0, 0, 0.3); color: var(--mint); padding: 0.12rem 0.35rem; }
 .article-content pre { margin: 2rem 0; overflow-x: auto; border: 1px solid rgba(244, 240, 255, 0.15); border-radius: 0.85rem; background: rgba(0, 0, 0, 0.3); padding: 1.25rem; }
 .article-content pre code { background: transparent; padding: 0; }
+.article-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem 0;
+  border-radius: 0.75rem;
+}
+.article-content img[src$=".gif"],
+.article-content img[src*="kael"],
+.article-content img[src*="kanekiv"],
+.article-content img[src*="cenario"] {
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
 
 /* Cursor piscando estilo terminal / caixa de diálogo de RPG */
 @keyframes blink {
