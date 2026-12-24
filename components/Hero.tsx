@@ -38,11 +38,11 @@ function Banner() {
       initial={{ opacity: 0, scale: 0.97, y: 20 }}
       animate={{ opacity: 1, scale: 1, y: 0 }}
       transition={{ duration: 0.9, ease: "easeOut" }}
-      className="relative h-[270px] w-full overflow-hidden rounded-[2rem] border-2 border-white/15 bg-[#231b4d] shadow-[0_24px_60px_-20px_rgba(255,107,94,0.45)] sm:h-[340px] sm:rounded-[2.5rem] lg:h-[414px]"
+      className="relative aspect-video w-full overflow-hidden rounded-[2rem] border-2 border-white/15 bg-[#231b4d] shadow-[0_24px_60px_-20px_rgba(255,107,94,0.45)] sm:rounded-[2.5rem]"
     >
       <Image
-        src="/images/welcome-background.gif"
-        alt="Arte animada de Tokyo Ghoul"
+        src="/images/stargirl-menu-theme.png"
+        alt="Tela principal de Stargirl em pixel art, com Lisa sobre a Lua e o menu do jogo"
         fill
         priority
         unoptimized
