@@ -28,7 +28,7 @@ const grotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: "Hak | Desenvolvedor de Jogos",
   description:
-    "Portfólio do Hak, desenvolvedor júnior de jogos. Projetos, game jams e um pouco da minha história.",
+    "Portfólio do Hak, desenvolvedor júnior de jogos. Conheça Stargirl, projetos autorais, game jams e um pouco da minha história.",
 };
 
 export default function RootLayout({

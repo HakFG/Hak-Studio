@@ -10,7 +10,7 @@ const LINKS = [
   { label: "Projetos", id: "projetos" },
   { label: "Blog", id: "blog" },
   { label: "Pixel Art", id: "pixel-art" },
-  { label: "Games Jam", id: "games-jam" },
+  { label: "Inspirações", id: "games-jam" },
   { label: "Sobre Mim", id: "sobre-mim" },
   { label: "Contatos", id: "contatos" },
 ];

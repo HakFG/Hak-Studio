@@ -11,7 +11,7 @@ import {
 const MENU = [
   { label: "Bem-Vindo", href: "#bem-vindo" },
   { label: "Meus Projetos", href: "#projetos" },
-  { label: "Games Jam", href: "#games-jam" },
+  { label: "Inspirações", href: "#games-jam" },
   { label: "Sobre Mim", href: "#sobre-mim" },
   { label: "Contatos", href: "#contatos" },
 ];
